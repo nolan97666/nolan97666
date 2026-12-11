@@ -14,9 +14,9 @@
 
 [![Outils](https://skillicons.dev/icons?i=linux,git,github,gitlab,arduino)](https://skillicons.dev)
 
-### IDE
+### IDEs et applications
 
-[![IDE](https://skillicons.dev/icons?i=vscode,visualstudio,eclipse)](https://skillicons.dev)
+[![IDE](https://skillicons.dev/icons?i=vscode,visualstudio,eclipse,notion)](https://skillicons.dev)
 
 ### Et aussi
 
