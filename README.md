@@ -4,7 +4,7 @@
 
 ### Langages
 
-[![Langages](https://skillicons.dev/icons?i=c,cpp,java,python,matlab,html,css,js,ts,glsl)](https://skillicons.dev)
+[![Langages](https://skillicons.dev/icons?i=c,cpp,java,python,matlab,html,js,ts)](https://skillicons.dev)
 
 ### Web et bases de données
 
