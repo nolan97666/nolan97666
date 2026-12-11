@@ -4,7 +4,7 @@
 
 ### Langages
 
-[![Langages](https://skillicons.dev/icons?i=c,cpp,java,python,matlab,html,css,js,ts)](https://skillicons.dev)
+[![Langages](https://skillicons.dev/icons?i=c,cpp,java,python,matlab,html,css,js,ts,glsl)](https://skillicons.dev)
 
 ### Web et bases de données
 
@@ -16,7 +16,7 @@
 
 ### IDEs et applications
 
-[![IDE](https://skillicons.dev/icons?i=vscode,visualstudio,eclipse,notion)](https://skillicons.dev)
+[![IDE](https://skillicons.dev/icons?i=vscode,visualstudio,notion)](https://skillicons.dev)
 
 ### Et aussi
 
