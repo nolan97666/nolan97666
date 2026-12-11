@@ -8,7 +8,7 @@
 
 ### Web et bases de données
 
-[![Web et BDD](https://skillicons.dev/icons?i=react,node,vite,tailwind,supabase,mysql,mongodb)](https://skillicons.dev)
+[![Web et BDD](https://skillicons.dev/icons?i=react,vite,tailwind,supabase,mysql,mongodb)](https://skillicons.dev)
 
 ### Systèmes et outils
 
